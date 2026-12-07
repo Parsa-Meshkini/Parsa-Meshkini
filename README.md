@@ -1,52 +1,29 @@
-# 👋 Welcome to My GitHub
+# Hi, I'm Parsa
 
-## About Me
-- 🎓 Computer Science student at York University
-- 💼 Passionate about backend development & scalable systems
-- 🚀 Building projects and solving problems daily
-- 🎯 Seeking Summer 2025/2026 Software Engineering internships
+I'm a Computer Science student at York University (Lassonde School of Engineering, class of 2028), based in Toronto. Most of what I build lives on the backend: APIs, data models, deployment, and lately AI agents that talk to real services.
 
-## 📊 Quick Stats
-- **365+ LeetCode solutions**
-- **10+ repositories** with diverse tech stacks
-- **Full-stack projects** from frontend to DevOps
-- **Problem-solver** with strong system design knowledge
+Outside of class I'm the Finance Director at [Hack the 6ix](https://hackthe6ix.com), one of Canada's largest student hackathons. I also run IT and systems operations at Ontario International High School, where I automate a lot of the Moodle and student-records work.
 
-## 🛠️ Tech Stack
+I'm looking for software engineering internships for summer 2027.
 
-**Languages:** Python, JavaScript, TypeScript, Java, SQL, Bash  
-**Frontend:** React, HTML5, CSS3, TypeScript, Flutter  
-**Backend:** Django, FastAPI, Node.js, REST APIs  
-**Databases:** PostgreSQL, MongoDB, MySQL, SQLite  
-**DevOps & Cloud:** Docker, AWS, Azure, GitHub Actions  
-**Tools & Platforms:** Git, Postman, Linux, VS Code  
+## Projects
 
-## 📌 Featured Projects
+- **[Jarvis](https://github.com/Parsa-Meshkini/Jarvis)**: AI agent that takes a plain-English request, finds real businesses on Google Maps, calls them with Twilio and an ElevenLabs voice, checks your Google Calendar and books the appointment.
+- **[CareerPilot](https://github.com/Parsa-Meshkini/CareerPilot)**: AI agent for managing a job search and applications. Java.
+- **[WeatherPulse](https://github.com/Parsa-Meshkini/weatherpulse)**: weather dashboard with accounts, saved locations, AQI insights and email alerts. React, Django, JWT, Redis.
+- **[Student Enrollment System](https://github.com/Parsa-Meshkini/student-enrollment-system)**: course enrollment platform with atomic enroll/drop and seat limits. Django REST Framework, React, PostgreSQL, Docker.
+- **[Aurora Agent](https://github.com/Parsa-Meshkini/aurora-agent)**: personal assistant on Gemini 2.5 Flash with streamed responses. Django REST, React.
+- **[LeetCode Problem Sets](https://github.com/Parsa-Meshkini/LeetCode_ProblemSets)**: my LeetCode solutions, sorted by difficulty and updated daily.
 
-Check my pinned repositories below to see my best work! Each project demonstrates:
-- Clean, maintainable code
-- Professional documentation
-- Real-world problem solving
-- Full-stack capabilities
+## Tools I use
 
-## 🎯 What I'm Currently Doing
-- ✅ Solving LeetCode problems daily 
-- ✅ Building full-stack web applications
-- ✅ Learning cloud architecture & DevOps practices
-- ✅ Contributing to open-source projects
-- ✅ Preparing for internship opportunities
+- **Languages:** Python, Java, TypeScript, JavaScript, SQL, Bash
+- **Backend:** Django / DRF, FastAPI, Node.js, REST APIs
+- **Frontend:** React, Vite, Flutter
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
+- **Infra:** Docker, AWS, Azure, GitHub Actions, Linux
+- **Automation:** Playwright
 
-## 🔗 Connect With Me
-- 💼 **LinkedIn:** [linkedin.com/in/parsameshkini](https://linkedin.com/in/parsameshkini)
-- 🌐 **Portfolio:** [parsameshkini.com](https://parsameshkini.com)
-- 📧 **Email:** parsa@parsameshkini.com
-- 📱 **Instagram:** [@pameshkini](https://instagram.com/pameshkini)
+## Contact
 
-## 📚 Latest Activity
-- Daily contributions to LeetCode solutions
-- Maintaining and improving existing projects
-- Learning new technologies and frameworks
-
----
-
-*Passionate about building great software. Always learning. Open to opportunities.* 🚀
+[LinkedIn](https://linkedin.com/in/parsameshkini) · [Portfolio](https://parsameshkini.com) · parsa@parsameshkini.com
